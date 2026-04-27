@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXtst-1.2.5.tar.xz",
+      "gost12": "b5fea979babc23bfe97b6ea8363990dd4e5b0631fba4349021b6f39cff4928bd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXtst-1.2.5.tar.xz",
+      "remote_url": "http://ftp.x.org/pub/individual/lib/libXtst-1.2.5.tar.xz",
+      "sha256": "b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242",
+      "size": 291748,
+      "token": "http://ftp.x.org/pub/individual/lib/libXtst-1.2.5.tar.xz",
+      "wanted": "libXtst-1.2.5.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXtst",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.5-1",
+    "name": "libXtst",
+    "release": "1",
+    "version": "1.2.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXtst.spec",
+    "gost12": "fb5cd1cfad6a08c22d06719472f8668f6cf5c82a8f24a4fef3c73caaa75334c7",
+    "preprocessed_sha256": "aff0fe263481795f41ad356a0e3a59af4df92fa42651c38842badebbec69d304",
+    "sha256": "1d54477964742b4d788abdf6d2a92ff426e32c92dad7d03e9ca1e54f45e3eb1d"
+  }
+}

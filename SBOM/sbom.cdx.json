@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libXtst",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXtst"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1d54477964742b4d788abdf6d2a92ff426e32c92dad7d03e9ca1e54f45e3eb1d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc190652fdde89fc25b4c24148aa07b353dedaa7483825910954a5d05dd55a0e"
+        }
+      ],
+      "purl": "pkg:rpm/libXtst@1.2.5-1",
+      "type": "library",
+      "version": "1.2.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242"
+        }
+      ],
+      "name": "libXtst-1.2.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://ftp.x.org/pub/individual/lib/libXtst-1.2.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libXtst-1.2.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libXtst",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXtst"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1d54477964742b4d788abdf6d2a92ff426e32c92dad7d03e9ca1e54f45e3eb1d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc190652fdde89fc25b4c24148aa07b353dedaa7483825910954a5d05dd55a0e"
+        }
+      ],
+      "purl": "pkg:rpm/libXtst@1.2.5-1",
+      "type": "library",
+      "version": "1.2.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

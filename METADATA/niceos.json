@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxtst:libxtst:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libXi-devel",
+      "proto"
+    ],
+    "Requires": [
+      "libX11",
+      "libXext",
+      "libXi",
+      "libXi-devel",
+      "libXtst = 1.2.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXtst@1.2.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fc190652fdde89fc25b4c24148aa07b353dedaa7483825910954a5d05dd55a0e",
+  "metadata_format": 2,
+  "package_dir": "libXtst",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXtst.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXtst-1.2.5.tar.xz",
+        "gost12": "b5fea979babc23bfe97b6ea8363990dd4e5b0631fba4349021b6f39cff4928bd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXtst-1.2.5.tar.xz",
+        "remote_url": "http://ftp.x.org/pub/individual/lib/libXtst-1.2.5.tar.xz",
+        "sha256": "b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242",
+        "size": 291748,
+        "token": "http://ftp.x.org/pub/individual/lib/libXtst-1.2.5.tar.xz",
+        "wanted": "libXtst-1.2.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.5-1",
+    "gost12": "fb5cd1cfad6a08c22d06719472f8668f6cf5c82a8f24a4fef3c73caaa75334c7",
+    "license": "MIT",
+    "name_tag": "libXtst",
+    "preprocessed_sha256": "aff0fe263481795f41ad356a0e3a59af4df92fa42651c38842badebbec69d304",
+    "release": "1",
+    "sha256": "1d54477964742b4d788abdf6d2a92ff426e32c92dad7d03e9ca1e54f45e3eb1d",
+    "summary": "X11 library for testing and monitoring user input",
+    "url": "http://www.x.org",
+    "version": "1.2.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.x.org",
+      "www.x.org"
+    ]
+  }
+}
